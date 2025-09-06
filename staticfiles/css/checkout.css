@@ -1,0 +1,585 @@
+.checkout-section {
+    padding: 0 20px;
+}
+
+#checkout-form {
+    max-width: 1460px;
+    margin: 0 auto 50px;
+    padding: 143px 32px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+    background: #fff;
+    border-radius: 45px;
+    box-shadow: 0px 0px 19px 0px rgba(202, 202, 202, 0.25);
+    position: relative;
+}
+
+.colBlocks {
+    display: flex;
+    gap: 155px;
+}
+
+.form-divider {
+    /* position: absolute; */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background-color: #D9D9D9;
+}
+
+.col {
+    flex: 1;
+}
+
+.col.summary {
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 46px;
+}
+
+.col.summary h3 {
+    text-align: center;
+}
+
+.order-items {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    /* padding-bottom: 24px; */
+    /* border-bottom: 1px solid; */
+}
+
+.col.summary h3,
+.order-item, .checkOrder {
+    font-family: Helvetica;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 125%;
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+}
+
+fieldset {
+    margin-bottom: 64px;
+    border: none;
+}
+
+legend {
+    color: var(--Primary-Pink, #C41F7B);
+    font-family: Helvetica;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 125%;
+    /* 40px */
+    margin-bottom: 20px;
+}
+
+.inputDiv {
+    display: flex;
+    gap: 36px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    color: #000;
+    font-family: Helvetica;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 125%;
+    /* 30px */
+}
+
+input[type=text],
+input[type=tel],
+input[type=email],
+select,
+textarea,
+.select2-selection {
+    width: 100%;
+    padding: 22px 20px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #000;
+    font-size: 24px;
+}
+
+textarea {
+    resize: none;
+    border-radius: 45px;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    margin-bottom: 28px;
+    cursor: pointer;
+}
+
+.delivTime {
+    color: rgba(0, 0, 0, 0.62);
+    margin-left: 7px;
+}
+
+.radio-group input {
+    margin-right: 8px;
+}
+
+.date-slots {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.date-slots button {
+    padding: 16.5px 25px;
+    border: 2px solid var(--Primary-Pink, #C41F7B);
+    background: #fff;
+    border-radius: 45px;
+    cursor: pointer;
+    color: var(--Primary-Pink, #C41F7B);
+    font-family: Helvetica;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 125%;
+    /* 25px */
+}
+
+.date-slots button.active {
+    color: #fff;
+}
+
+.summary .promo,
+.summary .total-line {
+    margin-bottom: 14px;
+    font-size: 18px;
+    color: rgba(0, 0, 0, 0.62);
+    font-family: Helvetica;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 125%;
+}
+
+.summary .total-line span {
+    float: right;
+    font-weight: 400;
+    color: #000;
+}
+
+.summary-total {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.summary-total .total-line {
+    color: #000;
+    border-top: 1px solid;
+    padding: 17px 74px 0 0;
+}
+
+.summary-bonus label {
+    display: flex;
+    align-items: center;
+    font-family: Helvetica, sans-serif;
+    font-size: 20px;
+    color: #444;
+    cursor: pointer;
+}
+
+.summary-bonus input[type="radio"] {
+    margin-right: 8px;
+    width: 18px;
+    height: 18px;
+    accent-color: #000;
+    /* чорний колір вибраного радіо */
+}
+
+.btn-submit {
+    background-color: #C41F7B;
+    color: #FFF;
+    padding: 18px 45px;
+    border-radius: 15px;
+    font-size: 18px;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.3s ease;
+    font-family: Helvetica;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 125%;
+    transition: 0.3s;
+    text-decoration: none;
+    width: 100%;
+
+    &:hover {
+        transform: scale(1.1);
+    }
+
+    &:active {
+        transform: scale(1);
+    }
+}
+
+.btn-submit:hover,
+.date-slots button.active {
+    background-color: #E147A3;
+}
+
+input[type="checkbox"] {
+    margin-bottom: 6px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #000;
+    border-radius: 50%;
+    position: relative;
+    cursor: pointer;
+    accent-color: #000;
+}
+
+input[type="checkbox"] {
+    border-radius: 0 !important;
+}
+
+input[type="radio"]::after,
+input[type="checkbox"]::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 10px;
+    height: 10px;
+    background: #000;
+    border-radius: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    transition: transform 0.15s ease;
+}
+
+input[type="radio"]:checked::after,
+input[type="checkbox"]:checked::after {
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.select-wrapper {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+
+.select-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+/* Стилі для одиночного селекту */
+.select2-container--default .select2-selection--single {
+    background-color: #fff;
+    /* фіолетовий бордер */
+    border: 1px solid black;
+    border-radius: 15px;
+    height: 75px;
+    line-height: 44px;
+    padding: 0 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: Helvetica;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 125%;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__clear {
+    display: none;
+}
+
+/* Текст обраного значення */
+.select2-container--default .select2-selection__rendered {
+    color: #111827;
+    line-height: 1.2;
+}
+
+/* Колір плейсхолдера */
+.select2-container--default .select2-selection__placeholder {
+    color: #9ca3af;
+}
+
+/* Стрілка */
+.select2-container--default .select2-selection__arrow {
+    height: 100%;
+    right: 12px;
+    top: 17px;
+    position: relative !important;
+    display: flex;
+    align-items: center;
+}
+
+.select2-container--default .select2-selection__arrow b {
+    border-color: #6b21a8 transparent transparent transparent;
+    border-style: solid;
+    border-width: 6px 5px 0 5px;
+}
+
+/* Сама дропдаун-панель */
+.select2-container--default .select2-dropdown {
+    border: 1px solid black;
+    border-radius: 0px 0px 8px 8px;
+    border-top: none !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.pickup-info {
+    font-family: Helvetica;
+    font-size: 24px !important;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 125%;
+}
+
+/* Пункти в списку */
+.select2-container--default .select2-results__option {
+    padding: 8px 12px;
+    font-family: Helvetica;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 125%;
+}
+
+/* Пункти-підсвічені */
+.select2-container--default .select2-results__option--highlighted {
+    background-color: #8b5cf6;
+    color: #fff;
+}
+
+.select2-search--dropdown .select2-search__field {
+    font-size: 24px;
+}
+
+/* Ховаємо оригінальний <select> */
+.select2-hidden-accessible {
+    display: none;
+}
+
+.prom {
+    color: rgba(0, 0, 0, 0.62);
+    font-family: Helvetica;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 125%;
+    padding: 10px;
+    border-top: none !important;
+    border-left: none !important;
+    border-right: none !important;
+    border-bottom: 1px solid #000;
+    border-radius: 0 !important;
+    width: 100%;
+    margin-bottom: 0 !important;
+}
+
+.no-disturb {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-family: Helvetica;
+    font-size: 19px;
+    font-style: normal;
+    font-weight: 700;
+}
+
+.select2-container--default.select2-container--open.select2-container--above .select2-selection--single,
+.select2-container--default.select2-container--open.select2-container--above .select2-selection--multiple {
+    border-top-left-radius: 8px !important;
+    border-top-right-radius: 8px !important;
+    border-bottom-left-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+}
+
+#delivery-note {
+    font-size: 16px;
+    margin-left: 0;
+    line-height: 100%;
+    margin-top: 10px;
+    opacity: 0.5;
+    /* text-align: center; */
+}
+
+@media (max-width: 1400px) {
+    #checkout-form {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .h2Allchecout {
+        font-size: 30px !important;
+    }
+
+    .summary .promo, .summary .total-line {
+        font-size: 19px;
+    }
+
+    .select2-container--default .select2-selection--single,
+    .select2-container--default .select2-results__option, .btn-submit {
+        font-size: 16px;
+    }
+
+    #checkout-form {
+        padding: 0;
+        box-shadow: none;
+        margin-bottom: 80px;
+    }
+
+    .form-divider {
+        display: none;
+    }
+
+    .colBlocks,
+    .inputDiv {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    legend {
+        font-weight: 700;
+        font-size: 24px;
+        margin-bottom: 16px;
+    }
+
+    .summaryField {
+        margin-bottom: 0;
+    }
+
+    .col.summary {
+        gap: 24px;
+        margin-top: 36px;
+    }
+
+    .col.summary h3 {
+        font-size: 24px;
+    }
+
+    input[type=text],
+    input[type=tel],
+    select,
+    textarea,
+    input[type=email] {
+        font-size: 16px;
+        margin-bottom: 13px;
+    }
+
+    label,
+    .pickup-info {
+        font-size: 16px !important;
+        font-style: normal;
+        font-weight: 600;
+    }
+
+    .legend {
+        font-size: 18px;
+        font-weight: 700;
+        opacity: 0.7;
+    }
+
+    .select2-container--default .select2-selection--single .select2-selection__rendered {
+        max-width: 410px;
+        overflow: hidden;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+    }
+
+    select {
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+        background-color: white;
+        background-image: url('data:image/svg+xml;utf8,<svg fill="%23000" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>');
+        background-repeat: no-repeat;
+        background-position: right 15px center;
+        background-size: 16px;
+    }
+
+    select {
+        box-sizing: border-box;
+    }
+
+    .legend:nth-last-of-type(1) {
+        margin-top: 11px;
+    }
+
+    .select-wrapper:last-child {
+        margin-bottom: 7px;
+    }
+
+    .col.summary {
+        max-width: 100%;
+        position: relative;
+    }
+
+    .prom {
+        text-transform: uppercase;
+        font-weight: bold;
+    }
+
+    .summary-total .total-line {
+        border-top: 0;
+        /* display: flex; */
+        justify-content: flex-start;
+        gap: 24px;
+        padding: 0;
+        margin: 0;
+    }
+
+    .summary-info .total-line {
+        font-weight: 300;
+        margin-bottom: 0;
+    }
+
+    .summary-info .total-line:last-child {
+        margin-top: 10px;
+    }
+
+    .summary-bonus label {
+        text-transform: uppercase;
+        color: rgba(0, 0, 0, 0.60);
+        border-bottom: 1px solid;
+        padding-bottom: 12px;
+        padding-left: 10px;
+    }
+
+    fieldset {
+        margin-bottom: 36px;
+    }
+
+    textarea {
+        border-radius: 15px;
+    }
+
+}

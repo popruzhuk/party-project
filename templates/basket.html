@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/staticfiles/css/style.css" />
+    <link rel="stylesheet" href="/staticfiles/css/basket.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/swiper/swiper-bundle.min.css"
+    />
+    <link rel="icon" href="/static/img/magic.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Magic</title>
+  </head>
+
+  <body>
+    <style>
+      @media (max-width: 768px) {
+        .footer-pc {
+          display: none !important;
+        }
+      }
+      @media (min-width: 769px) {
+        .footer-mobile {
+          display: none !important;
+        }
+      }
+    </style>
+    <section class="burger-menu">
+      <div class="burger-menu-inner">
+        <div class="burger-block">
+          <ul>
+            <li class="header-nav__item">
+              <a href="#categories">Магазин</a>
+            </li>
+            <li class="header-nav__item">
+              <a href="">Меню</a>
+            </li>
+            <li class="header-nav__item">
+              <a href="">Послуги</a>
+            </li>
+            <li class="header-nav__item">
+              <a href="#map">Карта</a>
+            </li>
+            <li class="header-nav__item">
+              <a href="">Галерея</a>
+            </li>
+            <li class="header-nav__item">
+              <a href="">Відгуки</a>
+            </li>
+            <li class="header-nav__item">
+              <a href="#contacts">Контакти</a>
+            </li>
+          </ul>
+        </div>
+        <a href="" class="burger-block">
+          <img src="/static/img/LogoMob.svg" alt="" />
+        </a>
+      </div>
+    </section>
+
+    <header>
+      <div class="header-inner">
+        <div class="headerBurger">
+          <a class="burger"><span></span></a>
+        </div>
+
+        <div class="header-block1">
+          <div class="header-logo-block">
+            <a href="" class="header-logo">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="126"
+                height="53"
+                viewBox="0 0 126 53"
+                fill="none"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M56.4863 0.0538446C56.3426 0.0702976 55.4071 0.180233 54.4061 0.2969L52.5864 0.510036L50.9125 2.21816C49.9919 3.15747 48.2496 4.93588 47.0409 6.16985C45.8315 7.40382 43.8547 9.42305 42.6468 10.657C33.5892 19.9133 31.3906 22.1479 31.3653 22.1217C31.3527 22.109 31.4077 21.7792 31.4881 21.3888C32.4117 16.8912 33.0987 11.808 33.4485 6.88032C33.5996 4.75041 33.7231 0.654376 33.6383 0.56912C33.5341 0.46442 29.4742 0.573604 28.5394 0.705975C26.7591 0.958005 25.5303 1.23846 24.0366 1.7313C20.9033 2.76559 18.3058 4.34582 16.0648 6.58043C14.9991 7.64389 14.5473 8.18384 13.751 9.34826C13.0007 10.4454 11.8709 12.5641 12.0362 12.5641C12.0659 12.5641 13.1161 12.1385 14.3694 11.6188L16.6476 10.6735L16.891 10.067C17.9895 7.33128 20.4039 4.73771 23.1435 3.34967C24.5978 2.61303 26.4562 2.17777 27.7579 2.26976C28.5022 2.32211 28.8743 2.38942 28.8743 2.47094C28.8743 2.5031 28.5356 3.1298 28.1218 3.86345C27.708 4.59711 26.9094 6.02178 26.3475 7.02989C25.0436 9.3692 25.345 8.82925 22.4774 13.9476C17.6077 22.6378 17.6442 22.5734 17.0919 23.4081C15.596 25.6688 13.4875 27.6439 11.5465 28.6034C10.4174 29.1621 9.51314 29.391 8.43694 29.391C7.22082 29.391 6.20938 29.0761 5.40483 28.4464C4.94786 28.0882 4.37775 27.2154 4.16341 26.5446C4.07112 26.2559 3.97139 26.0293 3.94162 26.0413C3.78458 26.1041 0.0022622 28.9901 2.94257e-05 29.0492C-0.00518038 29.1621 0.682515 29.794 1.17894 30.1328C2.45385 31.0026 4.13066 31.4057 6.06276 31.3062C10.7918 31.0617 15.1784 28.4718 19.3001 23.4911C20.4634 22.0843 21.2203 21.0486 22.3524 19.3128C23.4181 17.6779 23.7917 17.0445 25.8228 13.4241C26.6534 11.9433 27.6358 10.1933 28.0065 9.53523C28.3771 8.87711 28.7656 8.17936 28.8706 7.98417C29.2055 7.35821 29.2055 7.35521 29.0961 9.34826C28.7277 16.0656 27.7809 21.5668 26.1495 26.4646C25.8838 27.261 25.6792 27.9251 25.6933 27.9401C25.7082 27.9551 26.2113 27.8945 26.8105 27.8055L27.9008 27.6432L29.0715 26.4421C29.716 25.781 31.5841 23.877 33.2237 22.2115C36.6391 18.7414 47.5872 7.60425 48.9566 6.20725C49.6242 5.52594 49.8385 5.34347 49.7448 5.53417C49.6413 5.74656 46.4313 11.4969 44.1308 15.5929C42.4793 18.5328 40.152 22.6856 38.8287 25.0534C37.99 26.5543 36.7962 28.688 36.1747 29.7933C35.554 30.8986 35.0606 31.8185 35.0784 31.8365C35.1052 31.8626 38.1827 31.3017 42.3454 30.512C42.7748 30.4297 43.7394 30.2495 44.4881 30.1111C45.2368 29.972 45.8597 29.8457 45.8731 29.8307C46.0369 29.6362 46.5631 28.599 46.508 28.5795C46.4671 28.5653 46.0413 28.5915 45.5613 28.6379C44.4583 28.7448 43.109 28.7493 42.7406 28.6483C42.5843 28.6049 42.3595 28.4913 42.2412 28.3948C42.0618 28.2497 42.0194 28.151 41.9918 27.8145C41.9226 26.9739 42.5627 25.5888 45.0626 21.1645C45.5628 20.2798 46.601 18.4288 47.3713 17.0512C48.1409 15.6729 48.9603 14.2094 49.191 13.798C50.6312 11.2344 51.7602 9.22188 52.3802 8.11429C52.925 7.13908 55.5195 2.74091 57.0221 0.243055L57.168 0L56.9574 0.0119679C56.8413 0.0186987 56.6292 0.0373917 56.4863 0.0538446ZM108.52 3.92402C107.293 4.20447 106.036 5.13332 105.529 6.13246C105.17 6.83919 105.263 8.09485 105.703 8.51066C106.19 8.9706 107.237 9.15232 108.206 8.94591C109.93 8.57722 111.526 7.12711 111.683 5.7847C111.781 4.96355 111.451 4.32936 110.772 4.02723C110.315 3.82456 109.183 3.77295 108.52 3.92402ZM105.672 13.795C105.56 13.908 102.57 14.4203 99.2997 14.8869L98.6857 14.9744V15.2646V15.5555L99.002 15.5563C99.1762 15.557 99.8802 15.4845 100.566 15.3955C101.253 15.3072 101.832 15.2519 101.853 15.2728C101.889 15.3095 100.007 18.9089 98.0293 22.5854C96.2207 25.947 95.37 27.8145 95.0284 29.1733C94.8364 29.9354 94.8662 30.4768 95.1118 30.6765C95.5985 31.0721 97.7688 30.5913 100.069 29.5772C101.22 29.0701 104.756 27.3052 105.514 26.8594L106.054 26.5424V26.2028V25.864L105.812 26.0114C103.74 27.273 101.238 28.4786 100.032 28.7957C99.3734 28.9692 99.1419 28.9796 99.0876 28.8375C99.0124 28.6401 99.4411 27.6948 100.584 25.5395C100.758 25.2104 101.035 24.6884 101.198 24.3803C101.958 22.9459 104.776 17.6779 105.159 16.9765C105.394 16.5442 105.799 15.7836 106.06 15.2855L106.533 14.3806L106.241 14.0703C105.98 13.7943 105.773 13.6941 105.672 13.795ZM72.0041 14.2415C71.7994 14.2931 70.8445 14.528 69.8829 14.7628C68.8871 15.0058 68.0491 15.2504 67.9374 15.3312C67.6956 15.5062 67.6501 15.465 67.6501 15.0717C67.6501 14.8196 67.6047 14.7179 67.4045 14.5235C67.176 14.3006 67.124 14.2842 66.635 14.2842C65.602 14.2842 64.1655 14.7942 61.7638 16.0132C59.4425 17.1926 57.9175 18.2747 56.5934 19.6837C54.9285 21.4554 53.7102 23.696 53.3113 25.7197C53.1676 26.4496 53.1676 27.9251 53.3113 28.6154C53.5159 29.5936 54.0027 30.2936 54.7001 30.6107C55.1727 30.8261 56.1037 30.8687 56.679 30.702C57.9502 30.3325 59.2303 29.364 61.6708 26.923C61.6916 26.9021 61.635 27.0703 61.545 27.2969C60.925 28.8517 60.6593 29.9631 60.8022 30.3976C60.9139 30.7378 61.0597 30.8119 61.6202 30.8119C62.9963 30.8119 64.9559 30.1089 68.3989 28.3806C70.6115 27.2693 71.6855 26.6762 73.0274 25.8229L73.9019 25.2672V24.8544V24.4424L73.5856 24.6802C71.0216 26.6082 66.4109 28.9422 65.1673 28.9422C64.9567 28.9422 64.9522 28.934 64.9924 28.6304C65.0438 28.2497 65.6258 27.0591 67.1552 24.209C67.7841 23.0364 69.0427 20.6739 69.4356 19.9305C69.6522 19.5192 70.0213 18.8289 70.255 18.3974C70.4895 17.9651 70.8408 17.3092 71.0365 16.9391C71.4406 16.1725 71.7837 15.5301 72.1998 14.7613C72.3583 14.4681 72.4878 14.2071 72.4878 14.1817C72.4878 14.1226 72.4595 14.1264 72.0041 14.2415ZM88.1165 14.3455C86.922 14.6805 84.5031 15.6961 83.2796 16.3767C81.5581 17.3339 80.4328 18.1783 79.1489 19.4758C78.0258 20.6111 77.3716 21.5033 76.7025 22.8098C75.9032 24.3728 75.5586 25.5911 75.4879 27.11C75.441 28.1144 75.5155 28.6102 75.805 29.2384C76.3535 30.4267 77.3731 31.0273 78.491 30.8209C79.8984 30.5599 81.5097 29.4695 83.3942 27.5026L84.4153 26.4369L83.9874 27.2595C83.7522 27.712 83.5006 28.1832 83.4284 28.3066C83.3562 28.4299 82.6358 29.7761 81.8283 31.298C81.02 32.8199 80.2586 34.2498 80.1358 34.4764C80.013 34.7023 79.5947 35.4763 79.2062 36.1965C78.8185 36.9159 78.4702 37.5426 78.4329 37.589C78.3027 37.7498 75.895 37.8949 71.7808 37.9899C65.3534 38.1387 62.9196 38.4251 59.9739 39.3816C57.5602 40.1646 55.0499 41.626 54.1069 42.7964C53.3917 43.6848 53.1059 44.5232 53.1185 45.6943C53.149 48.4016 55.1816 50.9892 58.2345 52.2075C62.997 54.107 68.5767 52.5702 74.1244 47.831C76.704 45.627 78.8676 43.1523 80.7841 40.2132C81.4078 39.2582 81.5387 39.176 82.5584 39.1042C83.0169 39.072 88.6658 38.9763 95.1133 38.8918C101.56 38.8073 107.226 38.7071 107.703 38.6689C108.636 38.5941 109.18 38.4214 109.475 38.1058L109.637 37.933L108.199 37.8889C107.408 37.8642 101.352 37.8066 94.7411 37.7603C88.1299 37.7139 82.6923 37.6488 82.6566 37.6152C82.6209 37.5815 82.6916 37.3766 82.8144 37.156C83.0481 36.7372 83.3465 36.183 83.8757 35.1869C84.0506 34.8578 84.5359 33.9492 84.9534 33.1677C85.3717 32.3861 85.8904 31.4102 86.107 30.9989C86.3236 30.5875 86.8528 29.5944 87.2837 28.7927C87.7139 27.9902 88.3078 26.8796 88.6025 26.3247C90.0985 23.5053 92.1057 19.7293 92.3186 19.3322C92.4511 19.0854 92.7741 18.4841 93.0361 17.9958C93.5027 17.1275 94.0043 16.4604 94.3221 16.2877C94.4092 16.2398 94.5975 16.1815 94.7411 16.1576L95.0016 16.1142L95.024 15.6109C95.0418 15.1958 95.0255 15.1068 94.9302 15.1068C94.8669 15.1068 93.8473 15.2579 92.6654 15.4433C91.4828 15.6281 90.4535 15.7799 90.3768 15.7799C90.2577 15.7799 90.2421 15.7298 90.2622 15.4246C90.3255 14.4965 89.3408 14.0015 88.1165 14.3455ZM122.39 14.326C120.669 14.6663 118.019 15.6296 116.399 16.5038C114.279 17.6473 112.118 19.6329 110.796 21.6506C108.657 24.9157 108.274 28.1884 109.847 29.7686C110.978 30.9061 113.432 31.2157 115.999 30.5456C118.074 30.0042 120.65 28.5848 123.381 26.4795C124.541 25.5858 126 24.2868 126 24.1492C126 24.117 125.85 23.9682 125.668 23.8179L125.337 23.5449L125.093 23.8314C123 26.2903 119.563 28.7493 117.032 29.5981C116.098 29.9115 115.569 30.0132 114.836 30.0199C113.808 30.0304 113.371 29.7955 113.039 29.0537C112.802 28.5212 112.815 27.454 113.072 26.4743C113.572 24.5643 115.007 21.9916 116.759 19.8639C118.068 18.274 120.302 16.2959 121.609 15.5712C122.144 15.2736 123.266 14.8824 123.582 14.8824C124.178 14.8824 124.287 15.4919 123.908 16.7229C123.825 16.9937 123.771 17.23 123.789 17.2472C123.806 17.2651 124.135 17.0632 124.52 16.7992C125.131 16.3789 125.244 16.2667 125.423 15.898C125.714 15.2997 125.696 15.0088 125.349 14.6596C125.143 14.4524 124.966 14.3567 124.675 14.2939C124.155 14.1824 123.04 14.1981 122.39 14.326ZM66.7407 15.5974C66.9401 15.738 67.1292 16.0843 67.1292 16.3101C67.1292 16.4006 66.9401 16.8314 66.7087 17.2674C66.4772 17.7041 66.1721 18.2792 66.0299 18.547C65.8877 18.8139 65.1003 20.2947 64.2809 21.8376C63.4161 23.4649 62.6569 24.8021 62.4708 25.0227C61.8196 25.799 59.927 27.6514 59.3145 28.1136C58.2807 28.8936 57.7269 29.0903 57.3734 28.8024C57.0162 28.5122 57.107 27.1347 57.5714 25.7937C58.2003 23.9787 59.2006 22.3162 61.2793 19.6314C63.0811 17.3048 64.3114 16.1194 65.3943 15.6677C65.9011 15.456 66.4958 15.4246 66.7407 15.5974ZM89.2277 15.6744C89.4324 15.8472 89.4569 15.9122 89.4569 16.2765C89.4569 16.6407 89.3922 16.8104 88.8526 17.8589C88.5199 18.5043 88.1396 19.235 88.0078 19.4818C87.4757 20.4757 87.0649 21.2587 86.4791 22.3984C86.1405 23.0566 85.7944 23.7124 85.7103 23.8568C85.3077 24.5463 82.475 27.4764 81.5306 28.1809C80.9902 28.5833 80.2646 28.9422 79.9892 28.9422C79.8776 28.9422 79.7198 28.8689 79.6357 28.7785C79.5047 28.6371 79.4838 28.5167 79.4846 27.8997C79.4868 26.8729 79.8396 25.5798 80.4797 24.2591C80.8979 23.3961 82.152 21.4561 83.0116 20.3418C85.3605 17.298 86.3422 16.3071 87.6007 15.7088C88.2497 15.4 88.8876 15.3865 89.2277 15.6744ZM77.5488 39.1176C77.5488 39.2268 76.4458 40.9118 75.6896 41.958C73.0877 45.559 69.8703 48.6693 67.1582 50.2047C65.8126 50.966 64.2146 51.4843 62.936 51.5725C59.8667 51.7857 56.7691 49.5899 55.9601 46.6292C55.8321 46.1595 55.806 45.8933 55.8291 45.289C55.8536 44.6286 55.8871 44.4708 56.0985 44.0199C56.9284 42.2437 58.495 41.0359 61.1007 40.1609C63.2293 39.4459 65.1494 39.2328 70.4783 39.1176C74.6075 39.0279 77.5488 39.0279 77.5488 39.1176Z"
+                  fill="white"
+                />
+              </svg>
+            </a>
+          </div>
+
+          <nav class="header-nav">
+            <ul class="header-nav__list">
+              <li class="header-nav__item">
+                <a href="#categories">Категорії</a>
+              </li>
+              <li class="header-nav__item">
+                <a href="">Послуги</a>
+              </li>
+              <li class="header-nav__item">
+                <a href="#map">Карта</a>
+              </li>
+              <li class="header-nav__item">
+                <a href="">Галерея</a>
+              </li>
+              <li class="header-nav__item">
+                <a href="#reviews">Відгуки</a>
+              </li>
+              <li class="header-nav__item">
+                <a href="#contacts">Контакти</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="cart-store">
+          <a href="" class="cart-icon">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="28"
+              height="28"
+              viewBox="0 0 28 28"
+              fill="none"
+            >
+              <path
+                d="M23.75 27C24.827 27 25.7 26.1269 25.7 25.05C25.7 23.9731 24.827 23.1 23.75 23.1C22.6731 23.1 21.8 23.9731 21.8 25.05C21.8 26.1269 22.6731 27 23.75 27Z"
+                stroke="white"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M10.75 27C11.827 27 12.7 26.1269 12.7 25.05C12.7 23.9731 11.827 23.1 10.75 23.1C9.67309 23.1 8.80005 23.9731 8.80005 25.05C8.80005 26.1269 9.67309 27 10.75 27Z"
+                stroke="white"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M4.9 3.6H27L24.4 17.9H7.5L4.9 3.6ZM4.9 3.6C4.68333 2.73333 3.6 1 1 1"
+                stroke="white"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M24.4001 17.9H7.50015H5.20015C2.88054 17.9 1.65015 18.9156 1.65015 20.5C1.65015 22.0844 2.88054 23.1 5.20015 23.1H23.7501"
+                stroke="white"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span class="badge" style="display: none">0</span>
+          </a>
+
+          <div class="divider"></div>
+
+          <a href="" class="store-btn">Магазин</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="emptyBasket">
+    <h1>Отакої! <br> Ваш кошик порожній</h1>
+    <a href="{% url 'mainapp:market' %}" class="btn primary">До магазину</a>
+</section>
+    <!-- <section class="H2All">
+      <h2>КОШИК</h2>
+    </section> -->
+    <!-- <section class="cart">
+      <div class="cart-items">
+        {% for item in items %}
+        <div class="cart-item" data-product-id="{{ item.product.id }}">
+          <div class="cart-item-info">
+            {% if item.primary_photo %}
+            <img
+              src="{{ item.primary_photo.photo.url }}"
+              alt="{{ item.product.name }}"
+            />
+            {% else %}
+            <img
+              src="{% static 'img/no_photo.webp' %}"
+              alt="{{ item.product.name }}"
+            />
+            {% endif %}
+            <div class="cart-item-details">
+              <p class="cart-item-name">{{ item.product.name }}</p>
+              {% if item.product.weight %}
+              <span>{{ item.product.weight }} г</span>
+              {% endif %}
+            </div>
+          </div>
+
+          <div class="cart-item-quantity">
+            <button
+              class="quantity-minus"
+              data-product-id="{{ item.product.id }}"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="26"
+                height="3"
+                viewBox="0 0 26 3"
+                fill="none"
+              >
+                <path
+                  d="M1.75 1.5H23.75"
+                  stroke="#8B8B8B"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </button>
+            <span class="quantity-value">{{ item.quantity }}</span>
+            <button
+              class="quantity-plus"
+              data-product-id="{{ item.product.id }}"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="26"
+                height="25"
+                viewBox="0 0 26 25"
+                fill="none"
+              >
+                <path
+                  d="M1.75 12.495H23.75"
+                  stroke="#C41F7B"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M12.7549 1.5L12.7549 23.5"
+                  stroke="#C41F7B"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </button>
+          </div>
+
+          <div
+            class="cart-item-price"
+            data-base-price="{{ item.product.price }}"
+          >
+            {{ item.total_price }} ₴
+          </div>
+
+          <button
+            class="cart-item-remove"
+            data-product-id="{{ item.product.id }}"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="17"
+              height="23"
+              viewBox="0 0 17 23"
+              fill="none"
+            >
+              <g opacity="0.45">
+                <path
+                  d="M5.65323 1.50787C5.65323 1.29292 5.73862 1.08677 5.89061 0.934773C6.04261 0.782778 6.24876 0.697388 6.46371 0.697388H10.7863C11.0012 0.697388 11.2074 0.782778 11.3594 0.934773C11.5114 1.08677 11.5968 1.29292 11.5968 1.50787V2.31836H16.1895C16.4045 2.31836 16.6106 2.40375 16.7626 2.55574C16.9146 2.70774 17 2.91389 17 3.12884C17 3.34379 16.9146 3.54994 16.7626 3.70194C16.6106 3.85393 16.4045 3.93932 16.1895 3.93932H1.06048C0.84553 3.93932 0.63938 3.85393 0.487385 3.70194C0.33539 3.54994 0.25 3.34379 0.25 3.12884C0.25 2.91389 0.33539 2.70774 0.487385 2.55574C0.63938 2.40375 0.84553 2.31836 1.06048 2.31836H5.65323V1.50787Z"
+                  fill="#C41F7B"
+                />
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M2.40019 6.85186C2.41482 6.71965 2.47771 6.59748 2.5768 6.50875C2.6759 6.42002 2.80425 6.37096 2.93727 6.37097H14.3121C14.4452 6.37096 14.5735 6.42002 14.6726 6.50875C14.7717 6.59748 14.8346 6.71965 14.8492 6.85186L15.0653 8.7981C15.4555 12.307 15.4555 15.8482 15.0653 19.3571L15.0437 19.5484C14.9746 20.1695 14.7007 20.7498 14.2651 21.198C13.8295 21.6461 13.2571 21.9364 12.6382 22.023C9.97552 22.3958 7.27388 22.3958 4.61119 22.023C3.99211 21.9366 3.41946 21.6464 2.98366 21.1983C2.54786 20.7501 2.27375 20.1696 2.20459 19.5484L2.18298 19.3571C1.79317 15.8486 1.79317 12.3077 2.18298 8.79918L2.40019 6.85186ZM7.2739 10.5855C7.2739 10.3705 7.18851 10.1644 7.03651 10.0124C6.88452 9.86039 6.67837 9.775 6.46341 9.775C6.24846 9.775 6.04231 9.86039 5.89031 10.0124C5.73832 10.1644 5.65293 10.3705 5.65293 10.5855V18.15C5.65293 18.365 5.73832 18.5711 5.89031 18.7231C6.04231 18.8751 6.24846 18.9605 6.46341 18.9605C6.67837 18.9605 6.88452 18.8751 7.03651 18.7231C7.18851 18.5711 7.2739 18.365 7.2739 18.15V10.5855ZM11.5965 10.5855C11.5965 10.3705 11.5111 10.1644 11.3591 10.0124C11.2071 9.86039 11.0009 9.775 10.786 9.775C10.571 9.775 10.3649 9.86039 10.2129 10.0124C10.0609 10.1644 9.97551 10.3705 9.97551 10.5855V18.15C9.97551 18.365 10.0609 18.5711 10.2129 18.7231C10.3649 18.8751 10.571 18.9605 10.786 18.9605C11.0009 18.9605 11.2071 18.8751 11.3591 18.7231C11.5111 18.5711 11.5965 18.365 11.5965 18.15V10.5855Z"
+                  fill="#C41F7B"
+                />
+              </g>
+            </svg>
+          </button>
+        </div>
+        {% endfor %}
+      </div>
+
+      <div class="cart-footer">
+        <p class="cart-total">
+          Усього: <span class="cart-total-price">{{ total_price }}</span> ₴
+        </p>
+
+        <div class="basket-btns">
+          <a href="{% url 'mainapp:checkout' %}" class="checkout-btn"
+            >Перейти до оформлення!</a
+          >
+          <button class="clear-cart-btn" onclick="clearBasket()">
+            Очистити кошик
+          </button>
+        </div>
+      </div>
+    </section> -->
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const handleCartItemLayout = () => {
+          const cartItems = document.querySelectorAll(".cart-item");
+          const isMobile = window.innerWidth <= 768; // Перевіряємо, чи ширина екрану <= 768px
+
+          cartItems.forEach((item) => {
+            const quantityContainer = item.querySelector(".cart-item-quantity");
+            const removeButton = item.querySelector(".cart-item-remove");
+
+            if (!quantityContainer || !removeButton) {
+              return; // Пропускаємо, якщо елементи не знайдені
+            }
+
+            // Перевіряємо, чи кнопка видалення вже знаходиться в потрібному місці,
+            // щоб уникнути зайвих переміщень
+            const isRemoveButtonInsideQuantity =
+              quantityContainer.contains(removeButton);
+
+            if (isMobile) {
+              // Якщо мобільна версія і кнопка ще не в quantityContainer
+              if (!isRemoveButtonInsideQuantity) {
+                quantityContainer.appendChild(removeButton); // Переміщуємо кнопку
+                // console.log(`Moved remove button for product ${item.dataset.productId} to quantity container.`);
+              }
+            } else {
+              // Якщо десктопна версія і кнопка знаходиться в quantityContainer
+              if (isRemoveButtonInsideQuantity) {
+                // Знаходимо батьківський елемент cart-item та повертаємо кнопку туди
+                item.appendChild(removeButton);
+                // console.log(`Moved remove button for product ${item.dataset.productId} back to cart item.`);
+              }
+            }
+          });
+        };
+
+        // Викликаємо функцію при завантаженні сторінки
+        handleCartItemLayout();
+
+        // Додаємо слухача подій на зміну розміру вікна, щоб адаптувати макет
+        let resizeTimer;
+        window.addEventListener("resize", () => {
+          clearTimeout(resizeTimer);
+          resizeTimer = setTimeout(handleCartItemLayout, 200); // Затримка для оптимізації продуктивності
+        });
+      });
+    </script>
+
+    <footer class="footer" id="contacts">
+      <div class="footer-top">
+        <div class="footer-col footer-col--logo">
+          <a href="" class="footer-logo">
+            <img src="/static/img/logo default_pink.svg" alt="" />
+          </a>
+          <div class="footer-year">Magic 2025</div>
+          <a class="telFooter" href="telto:+380680400777">+380680400777</a>
+          <div class="footer-social">
+            <a
+              href="https://www.instagram.com/magic_rivne"
+              aria-label="Instagram"
+              class="social-icon"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="40"
+                height="40"
+                viewBox="0 0 40 40"
+                fill="none"
+              >
+                <path
+                  d="M20.3718 28.1309C24.79 28.1309 28.3718 24.5491 28.3718 20.1309C28.3718 15.7126 24.79 12.1309 20.3718 12.1309C15.9535 12.1309 12.3718 15.7126 12.3718 20.1309C12.3718 24.5491 15.9535 28.1309 20.3718 28.1309Z"
+                  stroke="#1C1C1C"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M31.3718 9.1516L31.3923 9.12891"
+                  stroke="#1C1C1C"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M2.37183 28.1616V12.1664C2.37183 6.64525 6.84764 2.16943 12.3688 2.16943H28.364C33.8852 2.16943 38.361 6.64525 38.361 12.1664V28.1616C38.361 33.6828 33.8852 38.1586 28.364 38.1586H12.3688C6.84764 38.1586 2.37183 33.6828 2.37183 28.1616Z"
+                  stroke="#1C1C1C"
+                  stroke-width="3"
+                />
+              </svg>
+            </a>
+            <a
+              href="https://www.tiktok.com/@magic_rivne"
+              aria-label="TikTok"
+              class="social-icon"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="38"
+                height="38"
+                viewBox="0 0 38 38"
+                fill="none"
+              >
+                <path
+                  d="M36.4573 11.6139V26.725C36.4573 31.941 32.2288 36.1694 27.0128 36.1694H11.9017C6.6857 36.1694 2.45728 31.941 2.45728 26.725V11.6139C2.45728 6.39786 6.6857 2.16943 11.9017 2.16943H27.0128C32.2288 2.16943 36.4573 6.39786 36.4573 11.6139Z"
+                  stroke="black"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M15.6796 19.1698C12.55 19.1698 10.0129 21.7067 10.0129 24.8364C10.0129 27.9661 12.55 30.5031 15.6796 30.5031C18.8093 30.5031 21.3463 27.9661 21.3463 24.8364V7.83643C21.9758 9.72531 24.3685 13.5031 28.9018 13.5031"
+                  stroke="black"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+            <a
+              href="https://www.youtube.com/@Magic-rivne"
+              aria-label="YouTube"
+              class="social-icon"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="49"
+                height="38"
+                viewBox="0 0 49 38"
+                fill="none"
+              >
+                <path
+                  d="M28.5427 19.1696L20.6677 23.9583V14.3809L28.5427 19.1696Z"
+                  fill="black"
+                  stroke="black"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M1.54272 20.8636V17.4753C1.54272 10.5428 1.54272 7.07663 3.58008 4.84636C5.61745 2.6161 8.82499 2.51956 15.24 2.32648C18.2799 2.23499 21.385 2.16943 24.0427 2.16943C26.7004 2.16943 29.8056 2.23499 32.8454 2.32648C39.2604 2.51956 42.468 2.6161 44.5053 4.84636C46.5427 7.07663 46.5427 10.5428 46.5427 17.4753V20.8636C46.5427 27.7959 46.5427 31.2622 44.5053 33.4923C42.468 35.7226 39.2606 35.8191 32.8456 36.0124C29.8057 36.1038 26.7004 36.1694 24.0427 36.1694C21.385 36.1694 18.2797 36.1038 15.2398 36.0124C8.82487 35.8191 5.61741 35.7226 3.58005 33.4923C1.54272 31.2622 1.54272 27.7959 1.54272 20.8636Z"
+                  stroke="black"
+                  stroke-width="3"
+                />
+              </svg>
+            </a>
+            <a href="#" aria-label="Facebook" class="social-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="22"
+                height="36"
+                viewBox="0 0 22 36"
+                fill="none"
+              >
+                <path
+                  d="M19.6282 2.16943H14.7191C12.5491 2.16943 10.468 3.01228 8.93372 4.51259C7.39927 6.01287 6.53726 8.04771 6.53726 10.1694V14.9694H1.62817V21.3694H6.53726V34.1694H13.0827V21.3694H17.9918L19.6282 14.9694H13.0827V10.1694C13.0827 9.74508 13.2552 9.33812 13.562 9.03806C13.8688 8.73801 14.2851 8.56943 14.7191 8.56943H19.6282V2.16943Z"
+                  stroke="#1C1C1C"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col footer-col--nav">
+          <ul class="footer-nav footer-pc">
+            <li><a href="#categories">Магазин</a></li>
+            <li><a href="">Послуги</a></li>
+            <li><a href="#map">Карта</a></li>
+            <li><a href="">Галерея</a></li>
+            <li><a href="#reviews">Відгуки</a></li>
+            <li><a href="#contacts">Контакти</a></li>
+          </ul>
+          <ul class="footer-addresses">
+            <li>
+              <a href="https://maps.app.goo.gl/vAeCV7BGFV2HPtgQ7"
+                >Соборна, 233</a
+              >
+            </li>
+            <li>
+              <a href="https://maps.app.goo.gl/5b4qdMT2mHP3iF1K7"
+                >Степана Бандери, 36</a
+              >
+            </li>
+            <li>
+              <a href="https://maps.app.goo.gl/akeiCVA2GRYACAPc6"
+                >Проспект Миру, 11/1</a
+              >
+            </li>
+            <li>
+              <a href="https://maps.app.goo.gl/tgxufScDWtWvAL1P9"
+                >Кулика і Гудачека, 42</a
+              >
+            </li>
+            <li>
+              <a href="https://maps.app.goo.gl/uqk7wWXN5p3uKGH4A"
+                >Генерала Безручка, 12</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-col--contact">
+          <h3 class="contact-title">
+            Залиште свій телефон<br />і ми з Вами зв'яжемось!
+          </h3>
+          <form
+            id="callback-form"
+            method="post"
+            action="/callback/submit/"
+            class="contact-form"
+          >
+            <input
+              type="tel"
+              id="phone-input"
+              name="phone"
+              placeholder="+38()"
+              required
+            />
+            <button type="submit" aria-label="Надіслати">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="25"
+                height="26"
+                viewBox="0 0 25 26"
+                fill="none"
+              >
+                <path
+                  d="M5.6066 19.9538L23.2843 2.2761M23.2843 2.2761L2.04651 2.30066M23.2843 2.2761L23.2597 23.5139"
+                  stroke="white"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </form>
+          <div
+            id="callback-message"
+            style="display: none; margin-top: 10px"
+          ></div>
+        </div>
+        <ul class="footer-nav footer-mobile">
+          <li><a href="#categories">Магазин</a></li>
+          <li><a href="">Послуги</a></li>
+          <li><a href="#map">Карта</a></li>
+          <li><a href="">Галерея</a></li>
+          <li><a href="#reviews">Відгуки</a></li>
+          <li><a href="#contacts">Контакти</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <a href="/privacy">Політика конфіденційності</a>
+        <a href="/terms">Політика використання</a>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Common header and footer scripts -->
+    <script src="/static/script/basket.js"></script>
+
+    <script>
+      // Phone input formatting script
+      (function () {
+        const phoneInput = document.getElementById("phone-input");
+        if (!phoneInput) return;
+
+        const PREFIX = "+380";
+
+        phoneInput.addEventListener("focus", () => {
+          if (!phoneInput.value.startsWith(PREFIX)) {
+            phoneInput.value = PREFIX;
+          }
+          setTimeout(
+            () =>
+              phoneInput.setSelectionRange(
+                phoneInput.value.length,
+                phoneInput.value.length
+              ),
+            0
+          );
+        });
+
+        phoneInput.addEventListener("keydown", (e) => {
+          const selStart = phoneInput.selectionStart;
+          if (
+            selStart <= PREFIX.length - 1 &&
+            (e.key === "Backspace" || e.key === "Delete")
+          ) {
+            e.preventDefault();
+          }
+        });
+
+        phoneInput.addEventListener("input", () => {
+          if (!phoneInput.value.startsWith(PREFIX)) {
+            let rest = phoneInput.value.slice(PREFIX.length).replace(/\D/g, "");
+            phoneInput.value = PREFIX + rest;
+          }
+        });
+
+        phoneInput.addEventListener("blur", () => {
+          if (phoneInput.value === PREFIX) {
+            phoneInput.value = "";
+          }
+        });
+      })();
+    </script>
+
+    <script>
+      // Функція для оновлення бейджа кошика при завантаженні сторінки
+      function fetchBasketCount() {
+        fetch("/basket/count/")
+          .then((response) => response.json())
+          .then((data) => {
+            if (data.total_items !== undefined) {
+              updateCartBadge(data.total_items);
+            }
+          });
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+        fetchBasketCount(); // автоматичний запит на завантаженні
+      });
+    </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const burger = document.querySelector(".headerBurger .burger");
+        const header = document.querySelector("header");
+        const mobileMenu = document.querySelector(".burger-menu");
+        const mobileMenuItems = document.querySelectorAll(
+          ".burger-menu .header-nav__item a"
+        ); // Додано вибір елементів меню
+
+        const closeBurgerMenu = () => {
+          burger.classList.remove("open");
+          header.classList.remove("open");
+          header.style.background = "#C41F7B"; // Встановлюємо початковий колір фону
+          mobileMenu.classList.remove("animate-open");
+          mobileMenu.classList.add("animate-close");
+          mobileMenu.addEventListener("animationend", handleAnimationEnd);
+        };
+
+        const handleAnimationEnd = (event) => {
+          if (event.animationName === "burger-close") {
+            mobileMenu.style.display = "none";
+            mobileMenu.classList.remove("animate-close");
+          } else if (event.animationName === "burger-open") {
+            mobileMenu.classList.remove("animate-open");
+          }
+        };
+
+        burger.addEventListener("click", () => {
+          const isOpen = burger.classList.toggle("open");
+
+          header.classList.toggle("open", isOpen);
+          header.style.background = isOpen ? "white" : "#C41F7B";
+
+          if (mobileMenu) {
+            mobileMenu.removeEventListener("animationend", handleAnimationEnd);
+
+            if (isOpen) {
+              mobileMenu.style.display = "block";
+              mobileMenu.classList.remove("animate-close");
+
+              mobileMenu.classList.remove("animate-open");
+              void mobileMenu.offsetWidth;
+              mobileMenu.classList.add("animate-open");
+
+              mobileMenu.addEventListener("animationend", handleAnimationEnd);
+            } else {
+              closeBurgerMenu(); // Використовуємо функцію для закриття
+            }
+          }
+        });
+
+        // Додаємо обробник подій для кожного елемента меню в бургер-меню
+        mobileMenuItems.forEach((item) => {
+          item.addEventListener("click", () => {
+            closeBurgerMenu();
+          });
+        });
+      });
+    </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const callbackForm = document.getElementById("callback-form");
+        const phoneInput = document.getElementById("phone-input");
+        const messageDiv = document.getElementById("callback-message");
+
+        if (callbackForm) {
+          callbackForm.addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            // Валідація телефону на клієнті
+            const phone = phoneInput.value.trim();
+            const phonePattern = /^\+380\d{9}$/;
+
+            if (!phonePattern.test(phone)) {
+              showMessage(
+                "Будь ласка, введіть номер у форматі: +380XXXXXXXXX",
+                "error"
+              );
+              return;
+            }
+
+            // Отримуємо CSRF токен
+            const csrfToken = document.querySelector(
+              "[name=csrfmiddlewaretoken]"
+            ).value;
+
+            // Блокуємо кнопку під час відправки
+            const submitButton = callbackForm.querySelector(
+              'button[type="submit"]'
+            );
+            submitButton.disabled = true;
+
+            // Відправляємо запит
+            fetch("/callback/submit/", {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/x-www-form-urlencoded",
+                "X-CSRFToken": csrfToken,
+              },
+              body: `phone=${encodeURIComponent(phone)}`,
+            })
+              .then((response) => response.json())
+              .then((data) => {
+                if (data.status === "success") {
+                  showMessage(data.message, "success");
+                  phoneInput.value = ""; // Очищаємо поле
+                } else {
+                  showMessage(data.message || "Виникла помилка", "error");
+                }
+              })
+              .catch((error) => {
+                showMessage("Помилка з'єднання. Спробуйте пізніше.", "error");
+              })
+              .finally(() => {
+                submitButton.disabled = false;
+              });
+          });
+        }
+
+        function showMessage(text, type) {
+          messageDiv.textContent = text;
+          messageDiv.style.display = "block";
+          messageDiv.style.color = type === "success" ? "#4CAF50" : "#f44336";
+
+          // Ховаємо повідомлення через 5 секунд
+          setTimeout(() => {
+            messageDiv.style.display = "none";
+          }, 5000);
+        }
+      });
+    </script>
+  </body>
+</html>
