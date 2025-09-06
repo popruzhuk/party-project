@@ -1,0 +1,1 @@
+Magic Space is a multi-page project developed in collaboration with backend developers. I was responsible for the frontend part, creating responsive layouts and implementing interactive features using JavaScript and other modern web technologies. The project demonstrates my ability to integrate clean design with dynamic functionality while working as part of a development team.
